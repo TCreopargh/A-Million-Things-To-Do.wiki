@@ -8,7 +8,7 @@
 ```JSON
 [
     {
-        "groupId": "String"
+        "groupId": "String",
         "groupName": "String"
     },
     ...
