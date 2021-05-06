@@ -1,8 +1,11 @@
 前端给后端POST到/data/workgroup
+```JSON
 {
     "uuid": String表示用户的UUID
 }
+```
 需要返回的是一个JSON数组，包含所有该用户参与的工作组：
+```JSON
 [
     {
         "groupId": String
@@ -10,3 +13,4 @@
     },
     ...
 ]
+```
