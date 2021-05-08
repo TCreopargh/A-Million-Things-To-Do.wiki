@@ -1,8 +1,7 @@
 前端给后端POST到/data/workgroup
 ```JSON
 {
-    "uuid": "String表示用户的UUID",
-    "authToken": "用户Token"
+    "uuid": "String表示用户的UUID"
 }
 需要先校验authToken的有效性再进行操作。
 ```
@@ -12,7 +11,6 @@
     {
         "groupId": "String",
         "groupName": "String"
-    },
-    ...
+    }
 ]
 ```
