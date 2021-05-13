@@ -1,1 +1,3 @@
-Welcome to the A-Million-Things-To-Do wiki!
+A-Million-Things-To-Do 项目文档
+
+请使用右侧的导航栏进行浏览
